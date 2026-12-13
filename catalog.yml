@@ -1,0 +1,6 @@
+version: 1
+unique_name: EDL.POV.Model.AtScale
+object_type: catalog
+label: EDL.POV.Model.AtScale
+aggressive_agg_promotion: false
+build_speculative_aggs: true
