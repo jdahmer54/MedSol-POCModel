@@ -1,0 +1,6 @@
+unique_name: Adjusted Length of Assignment (Sum)
+object_type: metric
+label: Adjusted Length of Assignment (Sum)
+calculation_method: sum
+column: AdjustedLengthofAssignment
+dataset: fact_deal_booked

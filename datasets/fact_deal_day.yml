@@ -1,0 +1,82 @@
+unique_name: fact_deal_day
+object_type: dataset
+label: fact_deal_day
+columns:
+  - name: ContactKey_AffiliateContact
+    data_type: int
+  - name: ContactKey_Traveler
+    data_type: int
+  - name: CustomerKey_Customer
+    data_type: int
+  - name: FirmKey_DHC
+    data_type: int
+  - name: CustomerKey_Affiliate
+    data_type: int
+  - name: DealDate
+    data_type: date
+  - name: DealKey_Deal
+    data_type: int
+  - name: DealStageTypeKey_DealStage
+    data_type: int
+  - name: JobKey_Job
+    data_type: int
+  - name: UnitKey_Unit
+    data_type: int
+  - name: UserKey_CC
+    data_type: int
+  - name: UserKey_CM
+    data_type: int
+  - name: UserKey_Owner
+    data_type: int
+  - name: UserKey_PlacementSpecialist
+    data_type: int
+  - name: UserKey_Manager
+    data_type: int
+  - name: UserKeyHist_CC
+    data_type: int
+  - name: UserKeyHist_CM
+    data_type: int
+  - name: BusChannelkey
+    data_type: int
+  - name: RevenuePerDay
+    data_type: decimal(13,6)
+  - name: GrossProfitPerDay
+    data_type: decimal(13,6)
+  - name: Customer_accountid
+    data_type: string
+  - name: Affiliate_accountid
+    data_type: string
+  - name: AffiliateContact_contactid
+    data_type: string
+  - name: CC_systemuserid
+    data_type: string
+  - name: CM_systemuserid
+    data_type: string
+  - name: Manager_systemuserid
+    data_type: string
+  - name: DealGUID
+    data_type: string
+  - name: DealID
+    data_type: string
+  - name: Job_ms_jobid
+    data_type: string
+  - name: Owner_systemuserid
+    data_type: string
+  - name: PlacementSpecialist_systemuserid
+    data_type: string
+  - name: Traveler_contactid
+    data_type: string
+  - name: Unit_msunitid
+    data_type: string
+  - name: CRCValue
+    data_type: string
+  - name: SourceSystemCode
+    data_type: int
+  - name: DataQualityScore
+    data_type: int
+  - name: LoadDateTime
+    data_type: datetime
+  - name: UpdateDateTime
+    data_type: datetime
+connection_id: con_test_gold_edw
+table: fact_deal_day

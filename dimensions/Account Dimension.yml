@@ -1,0 +1,36 @@
+unique_name: Account Dimension
+object_type: dimension
+label: Account
+hierarchies:
+  - unique_name: Account Key
+    label: Account Key
+    levels:
+      - unique_name: Account Key
+        is_hidden: true
+        secondary_attributes:
+          - unique_name: Account
+            label: Account
+            contains_unique_names: false
+            dataset: dim_customer
+            is_unique_key: false
+            key_columns:
+              - CustomerName
+            name_column: CustomerName
+          - unique_name: System
+            label: System Name
+            contains_unique_names: false
+            dataset: dim_customer
+            is_unique_key: false
+            key_columns:
+              - CustomerName_lvl1
+            name_column: CustomerName_lvl1
+level_attributes:
+  - unique_name: Account Key
+    label: Account Key
+    contains_unique_names: false
+    dataset: dim_customer
+    is_unique_key: true
+    key_columns:
+      - CustomerKey
+    name_column: CustomerKey
+type: standard

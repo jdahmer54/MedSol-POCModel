@@ -1,0 +1,7 @@
+unique_name: booked_gross_profit
+object_type: metric
+label: Booked Gross Profit
+calculation_method: sum
+column: GrossProfit
+dataset: fact_deal_booked
+format: general number

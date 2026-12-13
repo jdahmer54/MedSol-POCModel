@@ -1,0 +1,111 @@
+unique_name: fact_deal_booked
+object_type: dataset
+label: fact_deal_booked
+columns:
+  - name: DealGUID
+    data_type: string
+  - name: DealID
+    data_type: string
+  - name: BookedMultiplier
+    data_type: int
+  - name: BookedType
+    data_type: string
+  - name: DealKey_Deal
+    data_type: int
+  - name: EventDate
+    data_type: date
+  - name: MonthEndDate
+    data_type: date
+  - name: ContactKey_AffiliateContact
+    data_type: int
+  - name: ContactKey_Traveler
+    data_type: int
+  - name: CustomerKey_Affiliate
+    data_type: int
+  - name: CustomerKey_Customer
+    data_type: int
+  - name: FirmKey_DHC
+    data_type: int
+  - name: JobKey_Job
+    data_type: int
+  - name: UnitKey_Unit
+    data_type: int
+  - name: UserKey_CC
+    data_type: int
+  - name: UserKey_CM
+    data_type: int
+  - name: UserKeyHist_CC
+    data_type: int
+  - name: UserKeyHist_CM
+    data_type: int
+  - name: BusChannelkey
+    data_type: int
+  - name: BillRate
+    data_type: decimal(13,6)
+  - name: BillRateCWO
+    data_type: decimal(13,6)
+  - name: CallRate
+    data_type: decimal(13,6)
+  - name: ChargeRate
+    data_type: decimal(13,6)
+  - name: GrossPayPerPaycheck
+    data_type: decimal(13,6)
+  - name: GrossProfit
+    data_type: decimal(13,6)
+  - name: GrossProfitMargin
+    data_type: decimal(13,6)
+  - name: GrossProfitPerHour
+    data_type: decimal(13,6)
+  - name: LengthofAssignment
+    data_type: int
+  - name: OrientationCost
+    data_type: decimal(13,6)
+  - name: OrientationHours
+    data_type: int
+  - name: OvertimeCost
+    data_type: decimal(13,6)
+  - name: OvertimeHours
+    data_type: decimal(13,6)
+  - name: OvertimeRate
+    data_type: decimal(13,6)
+  - name: RegularHours
+    data_type: decimal(13,6)
+  - name: TakeHomePayPerPaycheck
+    data_type: decimal(13,6)
+  - name: TotalCosts
+    data_type: decimal(13,6)
+  - name: TotalRevenue
+    data_type: decimal(13,6)
+  - name: ContactID_AffiliateContact
+    data_type: string
+  - name: ContactID_Traveler
+    data_type: string
+  - name: CustomerID_Affiliate
+    data_type: string
+  - name: CustomerID_Customer
+    data_type: string
+  - name: JobID_Job
+    data_type: string
+  - name: UnitID_Unit
+    data_type: string
+  - name: UserID_CC
+    data_type: string
+  - name: UserID_CM
+    data_type: string
+  - name: CRCValue
+    data_type: string
+  - name: SourceSystemCode
+    data_type: int
+  - name: DataQualityScore
+    data_type: int
+  - name: LoadDateTime
+    data_type: datetime
+  - name: UpdateDateTime
+    data_type: datetime
+  - name: AdjustedLengthofAssignment
+    data_type: int
+  - name: Effective Adjusted Length of Assignment
+    data_type: int
+    sql: AdjustedLengthofAssignment*BookedMultiplier
+connection_id: con_test_gold_edw
+table: fact_deal_booked

@@ -1,0 +1,146 @@
+unique_name: NAE_Trial
+object_type: model
+label: NAE_Trial
+dimensions: []
+metrics:
+  - unique_name: booked_gross_profit
+    folder: Placed Metrics
+  - unique_name: Rowcount (fact_assignment_booked)
+    folder: Raw Metrics
+  - unique_name: Net Weeks Booked
+  - unique_name: Adjusted Length of Assignment (Sum)
+  - unique_name: Effective Adjusted Length of Assignment (Sum)
+relationships:
+  - unique_name: fact_deal_day_CustomerKey_Customer_to_Account Dimension_Account Key
+    from:
+      dataset: fact_deal_day
+      join_columns:
+        - CustomerKey_Customer
+    to:
+      dimension: Account Dimension
+      level: Account Key
+  - unique_name: >-
+      fact_assignment_booked_CustomerKey_Customer_to_Account Dimension_Account
+      Key
+    from:
+      dataset: fact_deal_booked
+      join_columns:
+        - CustomerKey_Customer
+    to:
+      dimension: Account Dimension
+      level: Account Key
+  - unique_name: >-
+      fact_assignment_booked_UserKeyHist_CM_to_Account Manager Dimension_Account
+      Manager Key History Manager Level
+    from:
+      dataset: fact_deal_booked
+      join_columns:
+        - UserKeyHist_CM
+    to:
+      dimension: Account Manager Dimension
+      level: Account Manager Key History
+  - unique_name: >-
+      fact_deal_day_UserKeyHist_CM_to_Account Manager Dimension_Account Manager
+      Key History Level
+    from:
+      dataset: fact_deal_day
+      join_columns:
+        - UserKeyHist_CM
+    to:
+      dimension: Account Manager Dimension
+      level: Account Manager Key History
+  - unique_name: fact_assignment_booked_DealKey_Deal_to_Assignment Dimension_Assignment Key
+    from:
+      dataset: fact_deal_booked
+      join_columns:
+        - DealKey_Deal
+    to:
+      dimension: Assignment Dimension
+      level: Assignment Key
+  - unique_name: fact_deal_day_DealKey_Deal_to_Assignment Dimension_Assignment Key
+    from:
+      dataset: fact_deal_day
+      join_columns:
+        - DealKey_Deal
+    to:
+      dimension: Assignment Dimension
+      level: Assignment Key
+  - unique_name: >-
+      fact_assignment_booked_ContactKey_Traveler_to_Clinician
+      Dimension_Clinician Key Level
+    from:
+      dataset: fact_deal_booked
+      join_columns:
+        - ContactKey_Traveler
+    to:
+      dimension: Clinician Dimension
+      level: Clinician Key
+  - unique_name: fact_deal_day_ContactKey_Traveler_to_Clinician Dimension_Clinician Key
+    from:
+      dataset: fact_deal_day
+      join_columns:
+        - ContactKey_Traveler
+    to:
+      dimension: Clinician Dimension
+      level: Clinician Key
+  - unique_name: fact_assignment_booked_JobKey_Job_to_Job Dimension_Job Key
+    from:
+      dataset: fact_deal_booked
+      join_columns:
+        - JobKey_Job
+    to:
+      dimension: Job Dimension
+      level: Job Key
+  - unique_name: fact_deal_day_JobKey_Job_to_Job Dimension_Job Key
+    from:
+      dataset: fact_deal_day
+      join_columns:
+        - JobKey_Job
+    to:
+      dimension: Job Dimension
+      level: Job Key
+  - unique_name: >-
+      fact_assignment_booked_UserKeyHist_CC_to_Recruiter Dimension_Recruiter Key
+      History
+    from:
+      dataset: fact_deal_booked
+      join_columns:
+        - UserKeyHist_CC
+    to:
+      dimension: Recruiter Dimension
+      level: Recruiter Key History
+  - unique_name: fact_deal_day_UserKeyHist_CC_to_Recruiter Dimension_Recruiter Key History
+    from:
+      dataset: fact_deal_day
+      join_columns:
+        - UserKeyHist_CC
+    to:
+      dimension: Recruiter Dimension
+      level: Recruiter Key History
+  - unique_name: fact_deal_day_DealDate_to_Calendar Date
+    from:
+      dataset: fact_deal_day
+      join_columns:
+        - DealDate
+    to:
+      dimension: Calendar Dimension
+      level: Date
+  - unique_name: fact_assignment_booked_EventDate_to_Calendar Date
+    from:
+      dataset: fact_deal_booked
+      join_columns:
+        - EventDate
+    to:
+      dimension: Calendar Dimension
+      level: Date
+  - unique_name: >-
+      fact_assignment_booked_DealKey_Deal_to_fact_assignment_booked_dimension_fact_assignment_booked_dimension
+      Level
+    from:
+      dataset: fact_deal_booked
+      join_columns:
+        - DealKey_Deal
+        - BookedType
+    to:
+      dimension: fact_assignment_booked_dimension
+      level: fact_assignment_booked_dimension Level

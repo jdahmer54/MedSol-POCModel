@@ -1,0 +1,55 @@
+unique_name: Calendar Dimension
+object_type: dimension
+label: Calendar
+hierarchies:
+  - unique_name: Calendar Hierarchy
+    label: Calendar Hierarchy
+    levels:
+      - unique_name: Year
+      - unique_name: Quarter
+      - unique_name: Month
+      - unique_name: Date
+        secondary_attributes:
+          - unique_name: End of Work Week
+            label: End of Work Week
+            contains_unique_names: false
+            dataset: dim_calendar
+            is_unique_key: false
+            key_columns:
+              - EndOfWorkWeek
+            name_column: EndOfWorkWeek
+level_attributes:
+  - unique_name: Date
+    label: Date
+    contains_unique_names: false
+    dataset: dim_calendar
+    is_unique_key: true
+    key_columns:
+      - Date
+    name_column: Date
+  - unique_name: Year
+    label: Year
+    contains_unique_names: false
+    dataset: dim_calendar
+    key_columns:
+      - Year
+    name_column: Year
+  - unique_name: Quarter
+    label: Quarter
+    contains_unique_names: false
+    dataset: dim_calendar
+    key_columns:
+      - Year
+      - Quarter
+    name_column: Quarter
+    sort_column: QuarterNumber
+  - unique_name: Month
+    label: Month
+    contains_unique_names: false
+    dataset: dim_calendar
+    key_columns:
+      - Year
+      - MonthNumber
+    name_column: MonthName
+    sort_column: MonthNumber
+type: standard

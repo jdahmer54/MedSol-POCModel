@@ -1,0 +1,323 @@
+unique_name: dim_deal
+object_type: dataset
+label: dim_deal
+columns:
+  - name: DealKeyHist
+    data_type: long
+  - name: DealKey
+    data_type: int
+  - name: DealGUID
+    data_type: string
+  - name: DealID
+    data_type: string
+  - name: DWDealID
+    data_type: string
+  - name: AffiliateFee
+    data_type: decimal(9,2)
+  - name: BillRate
+    data_type: decimal(9,2)
+  - name: BillRateCWO
+    data_type: decimal(9,2)
+  - name: BusinessChannel
+    data_type: string
+  - name: CallBackRateCWO
+    data_type: decimal(9,2)
+  - name: CallRate
+    data_type: decimal(9,2)
+  - name: CallRateCWO
+    data_type: decimal(9,2)
+  - name: CancellationPolicy
+    data_type: string
+  - name: CCApproved
+    data_type: string
+  - name: ChargeRate
+    data_type: decimal(9,2)
+  - name: ChargeRateCWO
+    data_type: decimal(9,2)
+  - name: ClientInterviewDate
+    data_type: date
+  - name: CMApproved
+    data_type: string
+  - name: CreatedOn
+    data_type: datetime
+  - name: CWOExternalDocID
+    data_type: string
+  - name: CWOInternalDocID
+    data_type: string
+  - name: CWOSignedDate
+    data_type: date
+  - name: CWOStatus
+    data_type: string
+  - name: DealBreakdown
+    data_type: string
+  - name: DealEndReason
+    data_type: string
+  - name: DealEndReasonNotes
+    data_type: string
+  - name: DealType
+    data_type: string
+  - name: DealSource
+    data_type: string
+  - name: DeclineDraftDeal
+    data_type: string
+  - name: CandidateDeclination
+    data_type: string
+  - name: CandidateNotMeetJobRequirementReason
+    data_type: string
+  - name: RecruiterDeclination
+    data_type: string
+  - name: DisplayCreatedOn
+    data_type: datetime
+  - name: DoubleTimeRateCWO
+    data_type: decimal(9,2)
+  - name: EndDate
+    data_type: date
+  - name: FileDueDaysPriortoStart
+    data_type: int
+  - name: FloatDetails
+    data_type: string
+  - name: GrossPayPerPaycheck
+    data_type: decimal(9,2)
+  - name: GrossProfitMargin
+    data_type: decimal(34,2)
+  - name: GrossProfitPerHour
+    data_type: decimal(9,2)
+  - name: GuaranteedHours
+    data_type: string
+  - name: HealthScreenZipCode
+    data_type: string
+  - name: HolidayRateCWO
+    data_type: decimal(9,2)
+  - name: HospitalFileDueDate
+    data_type: date
+  - name: HourlyWages
+    data_type: decimal(9,2)
+  - name: HousingType
+    data_type: string
+  - name: IsLocal
+    data_type: string
+  - name: LastWorkedDate
+    data_type: date
+  - name: LengthofAssignment
+    data_type: int
+  - name: Licenses
+    data_type: string
+  - name: ModifiedOn
+    data_type: datetime
+  - name: MSP
+    data_type: string
+  - name: Name
+    data_type: string
+  - name: NotesNotOnCWO
+    data_type: string
+  - name: NotesOnCWO
+    data_type: string
+  - name: OnboardingSystem
+    data_type: string
+  - name: OnboardingEmailSentDate
+    data_type: date
+  - name: OrientationCost
+    data_type: decimal(9,2)
+  - name: OrientationHours
+    data_type: int
+  - name: OverTimeCWO
+    data_type: decimal(9,2)
+  - name: OvertimeHours
+    data_type: decimal(9,2)
+  - name: OvertimePaidAfterxHours
+    data_type: string
+  - name: OvertimeRate
+    data_type: decimal(9,2)
+  - name: PacketAddressLine1
+    data_type: string
+  - name: PacketAddressLine2
+    data_type: string
+  - name: PacketCity
+    data_type: string
+  - name: PacketState
+    data_type: string
+  - name: PacketZip
+    data_type: string
+  - name: ParentDeal
+    data_type: string
+  - name: PlacementSpecialistAssigneddate
+    data_type: datetime
+  - name: Prescreen
+    data_type: string
+  - name: PrescreenInterviewDate
+    data_type: date
+  - name: ProcessId
+    data_type: string
+  - name: QualityStatusNotification
+    data_type: string
+  - name: ReadytoStart
+    data_type: string
+  - name: ReadytoStartCompletedDate
+    data_type: datetime
+  - name: RegularHours
+    data_type: decimal(9,2)
+  - name: RequiredCertifications
+    data_type: string
+  - name: RetentionType
+    data_type: string
+  - name: ReviewCandidate
+    data_type: string
+  - name: Shift
+    data_type: string
+  - name: ShiftNotes
+    data_type: string
+  - name: SMApproved
+    data_type: string
+  - name: Split
+    data_type: string
+  - name: StartDate
+    data_type: date
+  - name: Status
+    data_type: string
+  - name: StatusReason
+    data_type: string
+  - name: SubmittalPacket
+    data_type: string
+  - name: TAAExternalDocID
+    data_type: string
+  - name: TAAInternalDocID
+    data_type: string
+  - name: TAASignedDate
+    data_type: date
+  - name: TAAStatus
+    data_type: string
+  - name: TakeHomePayPerPaycheck
+    data_type: decimal(34,2)
+  - name: TerminatedDate
+    data_type: date
+  - name: TimeOffDetails
+    data_type: string
+  - name: TimeOffRequested
+    data_type: string
+  - name: VMS
+    data_type: string
+  - name: VendorType
+    data_type: string
+  - name: StageDateDraft
+    data_type: date
+  - name: StageDateSubmitted
+    data_type: date
+  - name: StageDatePresented
+    data_type: date
+  - name: StageDateInterviewed
+    data_type: date
+  - name: StageDateOffered
+    data_type: date
+  - name: StageDateOfferedExtension
+    data_type: date
+  - name: StageDateCCOfferAccepted
+    data_type: date
+  - name: StageDateCMApproved
+    data_type: date
+  - name: StageDateDealApproved
+    data_type: date
+  - name: StageDateTravelerWOCompleted
+    data_type: date
+  - name: StageDatePlaced
+    data_type: date
+  - name: StageDatePlacementCallCompleted
+    data_type: date
+  - name: StageDateWorkingTraveler
+    data_type: date
+  - name: StageDateCompletedAssignment
+    data_type: date
+  - name: StageDateJobCycleEnded
+    data_type: date
+  - name: StageDateBackOut
+    data_type: date
+  - name: StageDateCancelled
+    data_type: date
+  - name: StageDateTerminated
+    data_type: date
+  - name: Affiliate_accountid
+    data_type: string
+  - name: AffiliateContact_contactid
+    data_type: string
+  - name: CC_systemuserid
+    data_type: string
+  - name: CM_systemuserid
+    data_type: string
+  - name: CC_DWUserID
+    data_type: string
+  - name: CM_DWUserID
+    data_type: string
+  - name: Customer_accountid
+    data_type: string
+  - name: Job_ms_jobid
+    data_type: string
+  - name: Owner_systemuserid
+    data_type: string
+  - name: PlacementSpecialist_systemuserid
+    data_type: string
+  - name: Traveler_contactid
+    data_type: string
+  - name: Unit_msunitid
+    data_type: string
+  - name: DealStage_DealStageTypeKey
+    data_type: int
+  - name: RateCalcId
+    data_type: string
+  - name: CommissionStatus
+    data_type: string
+  - name: AtRiskCloseDate
+    data_type: datetime
+  - name: AtRiskSetDate
+    data_type: datetime
+  - name: AtRisk
+    data_type: string
+  - name: ClinicianExtensionPreference
+    data_type: string
+  - name: ClinicianExtensionPreferenceModifiedOn
+    data_type: datetime
+  - name: ClinicianExtensionStartDate
+    data_type: datetime
+  - name: ClinicianExtensionAssignmentLength
+    data_type: int
+  - name: AccountExtensionPreference
+    data_type: string
+  - name: AccountExtensionPreferenceModifiedOn
+    data_type: datetime
+  - name: AccountExtensionStartDate
+    data_type: datetime
+  - name: AccountExtensionAssignmentLength
+    data_type: int
+  - name: CRCValue
+    data_type: string
+  - name: SourceSystemCode
+    data_type: int
+  - name: DataQualityScore
+    data_type: int
+  - name: CurrentRecordIndicator
+    data_type: boolean
+  - name: RecordStatusCode
+    data_type: string
+  - name: LoadDateTime
+    data_type: datetime
+  - name: UpdateDateTime
+    data_type: datetime
+  - name: StartDateTime
+    data_type: datetime
+  - name: EndDateTime
+    data_type: datetime
+  - name: SplitProgenitorDealID
+    data_type: string
+  - name: HasSplit
+    data_type: boolean
+  - name: IsInternational
+    data_type: string
+  - name: Cutover Flag
+    data_type: boolean
+  - name: Rollover Flag
+    data_type: boolean
+connection_id: con_prod_gold_edw
+sql: |-
+  SELECT dd.*, da.`Cutover Flag`, da.`Rollover Flag`
+  FROM test.gold_edw.dim_deal dd
+  JOIN test.platinum_ms.dim_assignment da
+  ON dd.DealKey = da.AssignmentKey
+  WHERE dd.CurrentRecordIndicator

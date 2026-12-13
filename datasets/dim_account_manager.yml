@@ -1,0 +1,36 @@
+unique_name: dim_account_manager
+object_type: dataset
+label: dim_account_manager
+columns:
+  - name: AccountManagerKey
+    data_type: int
+  - name: AccountManagerKeyHist
+    data_type: long
+  - name: Account Manager ID
+    data_type: string
+  - name: Active
+    data_type: string
+  - name: Name
+    data_type: string
+  - name: Manager
+    data_type: string
+  - name: Site
+    data_type: string
+  - name: Title
+    data_type: string
+  - name: Director
+    data_type: string
+  - name: Vice President
+    data_type: string
+  - name: Role Assignment Area
+    data_type: string
+  - name: LoadDateTime
+    data_type: datetime
+  - name: UpdateDateTime
+    data_type: datetime
+  - name: KeyHash
+    data_type: string
+  - name: CRCValue
+    data_type: string
+connection_id: con_test_platinum_ms
+table: dim_account_manager

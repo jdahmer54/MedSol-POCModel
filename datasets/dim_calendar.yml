@@ -1,0 +1,118 @@
+unique_name: dim_calendar
+object_type: dataset
+label: dim_calendar
+columns:
+  - name: Date
+    comment: Date Key
+    data_type: date
+  - name: DayName
+    comment: Name of the Day
+    data_type: string
+  - name: DayNameAbbreviated
+    comment: Name of the Day abbreviated
+    data_type: string
+  - name: DayOfMonth
+    comment: Integer day of the month
+    data_type: int
+  - name: DayOfWeekNumber
+    comment: Integer day of the week
+    data_type: int
+  - name: DayOfYear
+    comment: Integer day of the year
+    data_type: int
+  - name: DaySuffix
+    comment: Day suffix like st, nd, rd or th
+    data_type: string
+  - name: EndOfWorkWeek
+    comment: End of the work week which is normally Saturday
+    data_type: date
+  - name: FirstDayOfMonth
+    comment: First day of the month
+    data_type: date
+  - name: FirstDayOfNextMonth
+    comment: First day of the next month
+    data_type: date
+  - name: FirstDayOfNextYear
+    comment: First day of the next year
+    data_type: date
+  - name: FirstDayOfQuarter
+    comment: First day of the next quarter
+    data_type: date
+  - name: FirstDayOfYear
+    comment: First day of the year
+    data_type: date
+  - name: HolidayName
+    comment: Holiday Name
+    data_type: string
+  - name: IsHoliday
+    comment: If the day is a holiday, then IsHoliday else IsNotHoliday
+    data_type: string
+  - name: IsMedSolHoliday
+    comment: >-
+      If the day is a Medical Solutions holiday, then IsMedSolHoliday else
+      IsNotMedSolHoliday
+    data_type: string
+  - name: IsWeekday
+    comment: If the day is Weekday, then IsWeekday else IsWeekend
+    data_type: string
+  - name: LastDayOfMonth
+    comment: Last day of the month
+    data_type: date
+  - name: LastDayOfQuarter
+    comment: First day of the quarter
+    data_type: date
+  - name: LastDayOfYear
+    comment: Last day of the year
+    data_type: date
+  - name: MonthName
+    comment: Name of the Month
+    data_type: string
+  - name: MonthNameShort
+    comment: Name of the month in short
+    data_type: string
+  - name: MonthNumber
+    comment: Integer month number
+    data_type: int
+  - name: MonthYear
+    comment: Month followed by the year
+    data_type: string
+  - name: Quarter
+    comment: Quarter name
+    data_type: string
+  - name: QuarterNumber
+    comment: Quarter number
+    data_type: int
+  - name: StartOfWorkWeek
+    comment: Start of work week
+    data_type: date
+  - name: WeekNumberOfMonth
+    comment: Week number of the Month
+    data_type: string
+  - name: WeekNumberOfYear
+    comment: Week number of the Year
+    data_type: string
+  - name: Year
+    comment: Year
+    data_type: string
+  - name: FirstDayOfPreviousMonth
+    comment: First day of the previous month
+    data_type: date
+  - name: FirstDayOfPreviousQuarter
+    comment: First day of the previous quarter
+    data_type: date
+  - name: FirstDayOfPreviousYear
+    comment: First day of the previous year
+    data_type: date
+  - name: FirstDayOfNextQuarter
+    comment: First day of the next quarter
+    data_type: date
+  - name: FirstDayOfPreviousWeek
+    comment: First day of the previous week
+    data_type: date
+  - name: FirstDayOfNextWeek
+    comment: First day of the next week
+    data_type: date
+  - name: WeekEndingStartOfMonth
+    data_type: date
+connection_id: con_prod_gold_edw
+table: dim_calendar

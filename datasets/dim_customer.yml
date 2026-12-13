@@ -1,0 +1,259 @@
+unique_name: dim_customer
+object_type: dataset
+label: dim_customer
+columns:
+  - name: CustomerKeyHist
+    data_type: long
+  - name: CustomerKey
+    data_type: int
+  - name: CustomerID
+    data_type: string
+  - name: CustomerName
+    data_type: string
+  - name: AccountNumber
+    data_type: string
+  - name: AccountStatus
+    data_type: string
+  - name: AccountType
+    data_type: string
+  - name: AddressCity
+    data_type: string
+  - name: AddressCounty
+    data_type: string
+  - name: AddressLatitude
+    data_type: double
+  - name: AddressLongitude
+    data_type: double
+  - name: AddressState
+    data_type: string
+  - name: AddressStreet1
+    data_type: string
+  - name: AddressStreet2
+    data_type: string
+  - name: AddressZip
+    data_type: string
+  - name: APSpecialist
+    data_type: string
+  - name: Association
+    data_type: string
+  - name: BlockNewJobs
+    data_type: string
+  - name: CallGuidelines
+    data_type: date
+  - name: CmID
+    data_type: string
+  - name: CmName
+    data_type: string
+  - name: CnALocationID
+    data_type: string
+  - name: ContractStatus
+    data_type: string
+  - name: CreatedOn
+    data_type: datetime
+  - name: CreditHold
+    data_type: string
+  - name: DefinitiveID
+    data_type: string
+  - name: Delegate
+    data_type: string
+  - name: DelegateEndDate
+    data_type: date
+  - name: DelegateStartDate
+    data_type: date
+  - name: DuplicateOf
+    data_type: string
+  - name: EETerritoryID
+    data_type: string
+  - name: ExtStayQuote
+    data_type: decimal(9,2)
+  - name: ExtStayQuoteDate
+    data_type: date
+  - name: FacilityType
+    data_type: string
+  - name: FileDueDaysPriortoStart
+    data_type: int
+  - name: FinancialReview
+    data_type: string
+  - name: FinancialReviewCompletedOn
+    data_type: date
+  - name: FormerlyKnownAs
+    data_type: string
+  - name: FyreExclude
+    data_type: string
+  - name: GuaranteedHours
+    data_type: string
+  - name: HospitalStatus
+    data_type: string
+  - name: HospitalTesting
+    data_type: string
+  - name: Hospitalworkweek
+    data_type: string
+  - name: HousingQuote
+    data_type: decimal(9,2)
+  - name: HousingQuoteDate
+    data_type: date
+  - name: HousingQuoteLastUpdate
+    data_type: date
+  - name: ImplementationDate
+    data_type: datetime
+  - name: InvoiceVia
+    data_type: string
+  - name: LastTouchDate
+    data_type: date
+  - name: LegalAccountName
+    data_type: string
+  - name: ModifiedOn
+    data_type: datetime
+  - name: MSP
+    data_type: string
+  - name: MSPContracted
+    data_type: string
+  - name: MSPCoordinator
+    data_type: string
+  - name: MSPFeesPercent
+    data_type: decimal(9,2)
+  - name: NonConcurrentCallbackOnCall
+    data_type: string
+  - name: NumberofBeds
+    data_type: int
+  - name: NumberofJobs
+    data_type: int
+  - name: NumberofOpenJobs
+    data_type: int
+  - name: NumberofOpenJobsLastUpdatedOn
+    data_type: datetime
+  - name: NumberofOpenJobsState
+    data_type: int
+  - name: NumberofOpenPositions
+    data_type: int
+  - name: NumberofOpenPositionsLastUpdatedOn
+    data_type: datetime
+  - name: NumberofTravelers
+    data_type: int
+  - name: OrientationHours
+    data_type: int
+  - name: OTAfterXHours
+    data_type: int
+  - name: OtherRates
+    data_type: decimal(9,2)
+  - name: OtherRatesDate
+    data_type: date
+  - name: ParentAccount
+    data_type: string
+  - name: PaymentTerms
+    data_type: string
+  - name: PPRJobFeed
+    data_type: string
+  - name: ProbationEnd
+    data_type: date
+  - name: ProbationLength
+    data_type: int
+  - name: ProbationStart
+    data_type: date
+  - name: ProtocolReviewCompleted
+    data_type: string
+  - name: QualityStatus
+    data_type: string
+  - name: RadiusRule
+    data_type: string
+  - name: RadiusRulemiles
+    data_type: int
+  - name: RebatePercentage
+    data_type: decimal(9,2)
+  - name: Region
+    data_type: string
+  - name: ReverseBilling
+    data_type: string
+  - name: SalesSegmentation
+    data_type: string
+  - name: ScrubsProvided
+    data_type: string
+  - name: SendMarketingMaterials
+    data_type: string
+  - name: Sizzle
+    data_type: string
+  - name: SlxId
+    data_type: string
+  - name: Status
+    data_type: string
+  - name: StatusReason
+    data_type: string
+  - name: TaxClassification
+    data_type: string
+  - name: TeachingFacility
+    data_type: string
+  - name: Telephone
+    data_type: string
+  - name: TraumaLevel
+    data_type: string
+  - name: TravelerFriendly
+    data_type: string
+  - name: UltiproLocationCode
+    data_type: string
+  - name: UltiproPtoCode
+    data_type: string
+  - name: VMS
+    data_type: string
+  - name: VMSContracted
+    data_type: boolean
+  - name: VMSFees
+    data_type: decimal(9,2)
+  - name: CustomerKey_lvl1
+    data_type: int
+  - name: CustomerKey_lvl2
+    data_type: int
+  - name: CustomerKey_lvl3
+    data_type: int
+  - name: CustomerKey_lvl4
+    data_type: int
+  - name: CustomerKey_lvl5
+    data_type: int
+  - name: CustomerKey_lvl6
+    data_type: int
+  - name: CustomerKey_lvl7
+    data_type: int
+  - name: CustomerKey_lvl8
+    data_type: int
+  - name: CustomerName_lvl1
+    data_type: string
+  - name: CustomerName_lvl2
+    data_type: string
+  - name: CustomerName_lvl3
+    data_type: string
+  - name: CustomerName_lvl4
+    data_type: string
+  - name: CustomerName_lvl5
+    data_type: string
+  - name: CustomerName_lvl6
+    data_type: string
+  - name: CustomerName_lvl7
+    data_type: string
+  - name: CustomerName_lvl8
+    data_type: string
+  - name: ContractStateFee
+    data_type: decimal(9,4)
+  - name: CRCValue
+    data_type: string
+  - name: CRCValueHierarcy
+    data_type: string
+  - name: SourceSystemCode
+    data_type: int
+  - name: LoadDateTime
+    data_type: datetime
+  - name: UpdateDateTime
+    data_type: datetime
+  - name: DataQualityScore
+    data_type: int
+  - name: CurrentRecordIndicator
+    data_type: boolean
+  - name: RecordStatusCode
+    data_type: string
+  - name: StartDateTime
+    data_type: datetime
+  - name: EndDateTime
+    data_type: datetime
+connection_id: con_test_gold_edw
+sql: |-
+  SELECT *
+  FROM test.gold_edw.dim_customer 
+  WHERE CurrentRecordIndicator

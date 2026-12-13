@@ -1,0 +1,62 @@
+unique_name: fact_assignment_booked_dimension
+object_type: dimension
+label: fact_assignment_booked
+hierarchies:
+  - unique_name: fact_assignment_booked_dimension Hierarchy
+    label: fact_assignment_booked_dimension Hierarchy
+    filter_empty: 'yes'
+    levels:
+      - unique_name: fact_assignment_booked_dimension Level
+        is_hidden: true
+        secondary_attributes:
+          - unique_name: Booked Type
+            label: Booked Type
+            contains_unique_names: false
+            dataset: fact_deal_booked
+            is_unique_key: false
+            key_columns:
+              - BookedType
+            name_column: BookedType
+          - unique_name: Event Date
+            label: Event Date
+            contains_unique_names: false
+            dataset: fact_deal_booked
+            is_unique_key: false
+            key_columns:
+              - EventDate
+            name_column: EventDate
+          - unique_name: Booked Multiplier
+            label: Booked Multiplier
+            contains_unique_names: false
+            dataset: fact_deal_booked
+            is_unique_key: false
+            key_columns:
+              - BookedMultiplier
+            name_column: BookedMultiplier
+          - unique_name: Length of Assignment
+            label: Length of Assignment
+            contains_unique_names: false
+            dataset: fact_deal_booked
+            is_unique_key: false
+            key_columns:
+              - LengthofAssignment
+            name_column: LengthofAssignment
+          - unique_name: Adjusted Length of Assignment
+            label: Adjusted Length of Assignment
+            contains_unique_names: false
+            dataset: fact_deal_booked
+            is_unique_key: false
+            key_columns:
+              - AdjustedLengthofAssignment
+            name_column: AdjustedLengthofAssignment
+level_attributes:
+  - unique_name: fact_assignment_booked_dimension Level
+    label: fact_assignment_booked_dimension Level
+    contains_unique_names: false
+    dataset: fact_deal_booked
+    is_unique_key: true
+    key_columns:
+      - DealKey_Deal
+      - BookedType
+    name_column: DealKey_Deal
+type: standard

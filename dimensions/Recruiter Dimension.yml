@@ -1,0 +1,44 @@
+unique_name: Recruiter Dimension
+object_type: dimension
+label: Recruiter
+hierarchies:
+  - unique_name: Recruiter Key History  Hierarchy
+    label: Recruiter Key History Hierarchy
+    levels:
+      - unique_name: Recruiter Key History
+        is_hidden: true
+        secondary_attributes:
+          - unique_name: Lead Assignment Area
+            label: Lead Assignment Area
+            contains_unique_names: false
+            dataset: dim_recruiter
+            is_unique_key: false
+            key_columns:
+              - Lead Assignment Area
+            name_column: Lead Assignment Area
+          - unique_name: Recruiter's Manager
+            label: Manager
+            contains_unique_names: false
+            dataset: dim_recruiter
+            is_unique_key: false
+            key_columns:
+              - Manager
+            name_column: Manager
+          - unique_name: Recruiter
+            label: Recruiter
+            contains_unique_names: false
+            dataset: dim_recruiter
+            is_unique_key: false
+            key_columns:
+              - Recruiter
+            name_column: Recruiter
+level_attributes:
+  - unique_name: Recruiter Key History
+    label: Recruiter Key History
+    contains_unique_names: false
+    dataset: dim_recruiter
+    is_unique_key: true
+    key_columns:
+      - RecruiterKeyHist
+    name_column: RecruiterKeyHist
+type: standard

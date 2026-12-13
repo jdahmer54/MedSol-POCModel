@@ -1,0 +1,75 @@
+unique_name: Assignment Dimension
+object_type: dimension
+label: Assignment
+hierarchies:
+  - unique_name: Assignment Key Hierarchy
+    label: Assignment Key Hierarchy
+    levels:
+      - unique_name: Assignment Key
+        secondary_attributes:
+          - unique_name: Assignment Type
+            label: Assignment Type
+            contains_unique_names: false
+            dataset: dim_deal
+            is_unique_key: false
+            key_columns:
+              - DealType
+            name_column: DealType
+          - unique_name: Retention Type
+            label: Retention Type
+            contains_unique_names: false
+            dataset: dim_deal
+            is_unique_key: false
+            key_columns:
+              - RetentionType
+            name_column: RetentionType
+          - unique_name: Assignment State
+            label: State
+            contains_unique_names: false
+            dataset: dim_deal
+            is_unique_key: false
+            key_columns:
+              - PacketState
+            name_column: PacketState
+          - unique_name: End Reason Type
+            label: End Reason Type
+            contains_unique_names: false
+            dataset: dim_deal
+            is_unique_key: false
+            key_columns:
+              - DealEndReason
+            name_column: DealEndReason
+          - unique_name: Split
+            label: Split
+            contains_unique_names: false
+            dataset: dim_deal
+            is_unique_key: false
+            key_columns:
+              - Split
+            name_column: Split
+          - unique_name: Cutover Flag
+            label: Cutover Flag
+            contains_unique_names: false
+            dataset: dim_deal
+            is_unique_key: false
+            key_columns:
+              - Cutover Flag
+            name_column: Cutover Flag
+          - unique_name: Rollover Flag
+            label: Rollover Flag
+            contains_unique_names: false
+            dataset: dim_deal
+            is_unique_key: false
+            key_columns:
+              - Rollover Flag
+            name_column: Rollover Flag
+level_attributes:
+  - unique_name: Assignment Key
+    label: Assignment Key
+    contains_unique_names: false
+    dataset: dim_deal
+    is_unique_key: false
+    key_columns:
+      - DealKey
+    name_column: DealKey
+type: standard

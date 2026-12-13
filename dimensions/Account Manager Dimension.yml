@@ -1,0 +1,52 @@
+unique_name: Account Manager Dimension
+object_type: dimension
+label: Account Manager
+hierarchies:
+  - unique_name: Account Manager Key History Hierarchy
+    label: Account Manager Key History Hierarchy
+    levels:
+      - unique_name: Account Manager Key History
+        is_hidden: true
+        secondary_attributes:
+          - unique_name: Account Manager
+            label: Account Manager
+            contains_unique_names: false
+            dataset: dim_account_manager
+            is_unique_key: false
+            key_columns:
+              - Name
+            name_column: Name
+          - unique_name: Director
+            label: Director
+            contains_unique_names: false
+            dataset: dim_account_manager
+            is_unique_key: false
+            key_columns:
+              - Director
+            name_column: Director
+          - unique_name: Vice President
+            label: Vice President
+            contains_unique_names: false
+            dataset: dim_account_manager
+            is_unique_key: false
+            key_columns:
+              - Vice President
+            name_column: Vice President
+          - unique_name: Manager
+            label: Manager
+            contains_unique_names: false
+            dataset: dim_account_manager
+            is_unique_key: false
+            key_columns:
+              - Manager
+            name_column: Manager
+level_attributes:
+  - unique_name: Account Manager Key History
+    label: Account Manager Key History
+    contains_unique_names: false
+    dataset: dim_account_manager
+    is_unique_key: true
+    key_columns:
+      - AccountManagerKeyHist
+    name_column: AccountManagerKeyHist
+type: standard

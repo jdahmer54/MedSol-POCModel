@@ -1,0 +1,28 @@
+unique_name: Clinician Dimension
+object_type: dimension
+label: Clinician
+hierarchies:
+  - unique_name: Clinician Key Hierarchy
+    label: Clinician Key Hierarchy
+    levels:
+      - unique_name: Clinician Key
+        is_hidden: true
+        secondary_attributes:
+          - unique_name: Clinician
+            label: Clinician
+            contains_unique_names: false
+            dataset: dim_clinician
+            is_unique_key: false
+            key_columns:
+              - Full Name
+            name_column: Full Name
+level_attributes:
+  - unique_name: Clinician Key
+    label: Clinician Key
+    contains_unique_names: false
+    dataset: dim_clinician
+    is_unique_key: true
+    key_columns:
+      - ClinicianKey
+    name_column: ClinicianKey
+type: standard

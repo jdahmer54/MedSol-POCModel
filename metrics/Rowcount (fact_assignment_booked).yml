@@ -1,0 +1,6 @@
+unique_name: Rowcount (fact_assignment_booked)
+object_type: metric
+label: Rowcount (fact_assignment_booked)
+calculation_method: count non-null
+column: DealKey_Deal
+dataset: fact_deal_booked

@@ -1,0 +1,209 @@
+unique_name: dim_job
+object_type: dataset
+label: dim_job
+columns:
+  - name: JobKeyHist
+    data_type: long
+  - name: JobKey
+    data_type: int
+  - name: CreatedOn
+    data_type: datetime
+  - name: ModifiedOn
+    data_type: datetime
+  - name: ASAP
+    data_type: string
+  - name: AcceptingLocal
+    data_type: string
+  - name: BSNRequired
+    data_type: string
+  - name: BillRate
+    data_type: decimal(18,2)
+  - name: LocalBillRate
+    data_type: decimal(18,2)
+  - name: BillRateActual
+    data_type: decimal(18,2)
+  - name: LocalBillRateActual
+    data_type: decimal(18,2)
+  - name: CallbackRate
+    data_type: decimal(38,18)
+  - name: LocalCallbackRate
+    data_type: decimal(18,2)
+  - name: CallbackRateActual
+    data_type: decimal(38,18)
+  - name: LocalCallbackRateActual
+    data_type: decimal(18,2)
+  - name: CallRate
+    data_type: decimal(18,2)
+  - name: LocalCallRate
+    data_type: decimal(18,2)
+  - name: ChargeRate
+    data_type: decimal(18,2)
+  - name: LocalChargeRate
+    data_type: decimal(18,2)
+  - name: OvertimeRate
+    data_type: decimal(18,2)
+  - name: LocalOvertimeRate
+    data_type: decimal(18,2)
+  - name: Call
+    data_type: string
+  - name: CancellationPolicy
+    data_type: string
+  - name: CareSetting
+    data_type: string
+  - name: RequiredCertifications
+    data_type: string
+  - name: ChartingSystem
+    data_type: string
+  - name: City
+    data_type: string
+  - name: Company
+    data_type: string
+  - name: CompletionBonus
+    data_type: decimal(9,2)
+  - name: ContainsFire
+    data_type: boolean
+  - name: ContainsStar
+    data_type: boolean
+  - name: ContainsRocket
+    data_type: boolean
+  - name: ContainsSnowman
+    data_type: boolean
+  - name: ContainsEightKeyCap
+    data_type: boolean
+  - name: ContainsTarget
+    data_type: boolean
+  - name: DirecthireFeeType
+    data_type: string
+  - name: DirecthireFlatFee
+    data_type: decimal(38,18)
+  - name: DirecthireGuarantee
+    data_type: int
+  - name: DirecthirePercentfee
+    data_type: decimal(38,18)
+  - name: DoubletimeRate
+    data_type: decimal(38,18)
+  - name: DoubletimeRateActual
+    data_type: decimal(38,18)
+  - name: Division
+    data_type: string
+  - name: EndDate
+    data_type: date
+  - name: Float
+    data_type: string
+  - name: FloatNotes
+    data_type: string
+  - name: GoalPostOverrideReason
+    data_type: string
+  - name: GuaranteedHours
+    data_type: string
+  - name: HasGoalPostOverride
+    data_type: string
+  - name: HasSignonBonus
+    data_type: string
+  - name: Hospitalworkweek
+    data_type: string
+  - name: InternalActiveCandidates
+    data_type: int
+  - name: InternalInterview
+    data_type: string
+  - name: IsInterviewOnsite
+    data_type: string
+  - name: IsPreferredClient
+    data_type: string
+  - name: IsRelocationPaid
+    data_type: string
+  - name: ExcludefromWebsite
+    data_type: string
+  - name: Salary
+    data_type: string
+  - name: JobCloseDate
+    data_type: date
+  - name: JobId
+    data_type: string
+  - name: JobNumber
+    data_type: string
+  - name: JobRank
+    data_type: string
+  - name: JobStatus
+    data_type: string
+  - name: JobType
+    data_type: string
+  - name: Latitude
+    data_type: decimal(9,2)
+  - name: LengthofAssignment
+    data_type: long
+  - name: LicenseToSubmit
+    data_type: string
+  - name: Name
+    data_type: string
+  - name: OrientationHours
+    data_type: int
+  - name: OTHours
+    data_type: long
+  - name: PositionsOpen
+    data_type: int
+  - name: RelocationAmount
+    data_type: decimal(38,18)
+  - name: SalaryHigh
+    data_type: decimal(38,18)
+  - name: SalaryLow
+    data_type: decimal(38,18)
+  - name: SignonBonusAmount
+    data_type: decimal(38,18)
+  - name: Shift
+    data_type: string
+  - name: ShiftLength
+    data_type: string
+  - name: StartDate
+    data_type: date
+  - name: State
+    data_type: string
+  - name: Title
+    data_type: string
+  - name: TraumaLevel
+    data_type: string
+  - name: UnitTypeName
+    data_type: string
+  - name: VmsName
+    data_type: string
+  - name: NumberYrsExperienceReq
+    data_type: string
+  - name: Status
+    data_type: string
+  - name: StatusReason
+    data_type: string
+  - name: CRCValue
+    data_type: string
+  - name: SourceSystemCode
+    data_type: int
+  - name: StaffingClinicalGroup
+    data_type: string
+  - name: DataQualityScore
+    data_type: int
+  - name: LoadDateTime
+    data_type: datetime
+  - name: UpdateDateTime
+    data_type: datetime
+  - name: CurrentRecordIndicator
+    data_type: boolean
+  - name: RecordStatusCode
+    data_type: string
+  - name: StartDateTime
+    data_type: datetime
+  - name: EndDateTime
+    data_type: datetime
+  - name: StaffingDivision
+    data_type: string
+  - name: StaffingSubdivision
+    data_type: string
+  - name: HardToFillFlag
+    data_type: boolean
+  - name: Origin
+    data_type: string
+  - name: HireReason
+    data_type: string
+connection_id: con_test_gold_edw
+sql: |-
+  SELECT *
+  FROM test.gold_edw.dim_job
+  WHERE CurrentRecordIndicator

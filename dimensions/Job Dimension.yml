@@ -1,0 +1,51 @@
+unique_name: Job Dimension
+object_type: dimension
+label: Job
+hierarchies:
+  - unique_name: Job Key Hierarchy
+    label: Job Key Hierarchy
+    levels:
+      - unique_name: Job Key
+        secondary_attributes:
+          - unique_name: Staffing Division
+            label: Division
+            contains_unique_names: false
+            dataset: dim_job
+            is_unique_key: false
+            key_columns:
+              - StaffingDivision
+            name_column: StaffingDivision
+          - unique_name: Staffing Subdivision
+            label: Subdivision
+            contains_unique_names: false
+            dataset: dim_job
+            is_unique_key: false
+            key_columns:
+              - StaffingSubdivision
+            name_column: StaffingSubdivision
+          - unique_name: Job Title
+            label: Title
+            contains_unique_names: false
+            dataset: dim_job
+            is_unique_key: false
+            key_columns:
+              - Title
+            name_column: Title
+          - unique_name: Job Specialty
+            label: Specialty
+            contains_unique_names: false
+            dataset: dim_job
+            is_unique_key: false
+            key_columns:
+              - UnitTypeName
+            name_column: UnitTypeName
+level_attributes:
+  - unique_name: Job Key
+    label: Job Key
+    contains_unique_names: false
+    dataset: dim_job
+    is_unique_key: true
+    key_columns:
+      - JobKey
+    name_column: JobKey
+type: standard

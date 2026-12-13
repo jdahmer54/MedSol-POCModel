@@ -1,0 +1,6 @@
+unique_name: con_prod_gold_edw
+object_type: connection
+label: con_prod_gold_edw
+as_connection: AtScalePOV
+database: prod
+schema: gold_edw

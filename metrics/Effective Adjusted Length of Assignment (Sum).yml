@@ -1,0 +1,6 @@
+unique_name: Effective Adjusted Length of Assignment (Sum)
+object_type: metric
+label: Effective Adjusted Length of Assignment (Sum)
+calculation_method: sum
+column: Effective Adjusted Length of Assignment
+dataset: fact_deal_booked
