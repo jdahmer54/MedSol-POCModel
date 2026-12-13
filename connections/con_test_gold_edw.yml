@@ -1,6 +1,6 @@
 unique_name: con_test_gold_edw
 object_type: connection
 label: con_test_gold_edw
-as_connection: AtScalePOV
-database: test
-schema: gold_edw
+as_connection: Databricks
+database: se_library
+schema: nae_demo2

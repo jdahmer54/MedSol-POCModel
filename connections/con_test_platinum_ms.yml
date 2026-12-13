@@ -1,6 +1,6 @@
 unique_name: con_test_platinum_ms
 object_type: connection
 label: con_test_platinum_ms
-as_connection: AtScalePOV
-database: test
-schema: platinum_ms
+as_connection: Databricks
+database: se_library
+schema: nae_demo2
