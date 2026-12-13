@@ -1,0 +1,14 @@
+unique_name: total_backed-_out_profit_lost
+object_type: metric_calc
+label: Total Backed-Out Profit Lost
+expression: >-
+  Sum( 
+
+  {[fact_assignment_booked_dimension].[Booked Type].[Booked Type].&[BackedOut],
+
+  [fact_assignment_booked_dimension].[Booked Type].[Booked
+  Type].&[SplitBackedOut]},
+
+  -1*[Measures].[booked_gross_profit]
+
+  )

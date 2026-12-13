@@ -1,0 +1,18 @@
+unique_name: Booked_Type
+object_type: dimension
+label: Booked Type
+hierarchies:
+  - unique_name: Booked_Type_Hierarchy
+    label: Booked Type Hierarchy
+    levels:
+      - unique_name: Booked_Type_Level
+is_degenerate: true
+level_attributes:
+  - unique_name: Booked_Type_Level
+    label: Booked Type Level
+    contains_unique_names: false
+    dataset: fact_deal_booked
+    key_columns:
+      - BookedType
+    name_column: BookedType
+type: standard

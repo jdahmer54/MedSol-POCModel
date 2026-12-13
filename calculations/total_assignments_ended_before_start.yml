@@ -1,0 +1,6 @@
+unique_name: total_assignments_ended_before_start
+object_type: metric_calc
+label: Total Assignments Ended Before Start
+expression: >-
+  [Measures].[total_assignments_backed_out] +
+  [Measures].[total_assignments_cancelled]

@@ -1,7 +1,8 @@
 unique_name: NAE_Trial
 object_type: model
 label: NAE_Trial
-dimensions: []
+dimensions:
+  - Booked_Type
 metrics:
   - unique_name: booked_gross_profit
     folder: Placed Metrics
@@ -10,6 +11,11 @@ metrics:
   - unique_name: Net Weeks Booked
   - unique_name: Adjusted Length of Assignment (Sum)
   - unique_name: Effective Adjusted Length of Assignment (Sum)
+  - unique_name: m_fact_deal_booked_DealGUID_dc
+  - unique_name: total_assignments_backed_out
+  - unique_name: total_assignments_cancelled
+  - unique_name: total_assignments_terminated
+  - unique_name: total_assignment_profit
 relationships:
   - unique_name: fact_deal_day_CustomerKey_Customer_to_Account Dimension_Account Key
     from:

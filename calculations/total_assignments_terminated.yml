@@ -1,0 +1,14 @@
+unique_name: total_assignments_terminated
+object_type: metric_calc
+label: Total Assignments Terminated
+expression: >-
+  Sum(
+
+  {[fact_assignment_booked_dimension].[Booked Type].[Booked Type].&[Terminated],
+
+  [fact_assignment_booked_dimension].[Booked Type].[Booked
+  Type].&[SplitTerminated]},
+
+  [Measures].[m_fact_deal_booked_DealGUID_dc]
+
+  )

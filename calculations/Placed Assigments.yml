@@ -1,0 +1,9 @@
+unique_name: Placed Assigments
+object_type: metric_calc
+label: Placed Assigments
+expression: |-
+  Sum(
+  {[fact_assignment_booked_dimension].[Booked Type].[Booked Type].&[Placed],
+  [fact_assignment_booked_dimension].[Booked Type].[Booked Type].&[Extension]},
+  [Measures].[Rowcount (fact_assignment_booked)]
+  )
