@@ -1,0 +1,4 @@
+unique_name: total_terminated_percent
+object_type: metric_calc
+label: Total Terminated %
+expression: '[Measures].[total_assignments_terminated] + [Measures].[Placed Assigments]'

@@ -1,0 +1,4 @@
+unique_name: total_backed_Out_percent
+object_type: metric_calc
+label: Total Backed-Out %
+expression: '[Measures].[total_assignments_backed_out] + [Measures].[Placed Assigments]'

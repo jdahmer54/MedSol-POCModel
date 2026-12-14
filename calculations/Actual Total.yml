@@ -1,0 +1,6 @@
+unique_name: Actual Total
+object_type: metric_calc
+label: Actual Total
+expression: >-
+  [Measures].[Placed Assigments]-
+  (([Measures].[total_assignments_backed_out]+[Measures].[total_assignments_cancelled]))
