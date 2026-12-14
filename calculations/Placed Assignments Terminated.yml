@@ -4,5 +4,5 @@ label: Placed Assignments Terminated
 expression: |-
   Sum(
   [Placed Assignments].[is_ever_terminated].[is_ever_terminated],
-  [Measures].[Placed Row Count]
+  [Measures].[m_fact_deal_booked_PlacedRowCount_sum]
   )

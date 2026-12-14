@@ -4,5 +4,5 @@ label: Placed Assignments Cancelled
 expression: |-
   Sum(
   [Placed Assignments].[is_ever_cancelled].[is_ever_cancelled].&[1],
-  [Measures].[Placed Row Count]
+  [Measures].[m_fact_deal_booked_PlacedRowCount_sum]
   )
