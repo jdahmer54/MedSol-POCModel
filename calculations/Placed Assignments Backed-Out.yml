@@ -1,0 +1,8 @@
+unique_name: Placed Assignments Backed-Out
+object_type: metric_calc
+label: Placed Assignments Backed-Out
+expression: |-
+  Sum(
+  [Placed Assignments].[is_ever_backed_out].[is_ever_backed_out].&[1],
+  [Measures].[Placed Row Count]
+  )

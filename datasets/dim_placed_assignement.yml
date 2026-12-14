@@ -1,0 +1,21 @@
+unique_name: dim_placed_assignement
+object_type: dataset
+label: dim_placed_assignement
+columns:
+  - name: DealKey_Deal
+    data_type: int
+  - name: is_ever_backed_out
+    data_type: int
+  - name: is_ever_cancelled
+    data_type: int
+  - name: is_ever_terminated
+    data_type: int
+connection_id: con_prod_gold_edw
+sql: |-
+  SELECT
+      DealKey_Deal,
+      MAX(CASE WHEN BookedType IN ('BackedOut','SplitBackedOut')   THEN 1 ELSE 0 END) AS is_ever_backed_out,
+      MAX(CASE WHEN BookedType IN ('Cancelled','SplitCancelled')   THEN 1 ELSE 0 END) AS is_ever_cancelled,
+      MAX(CASE WHEN BookedType IN ('Terminated','SplitTerminated') THEN 1 ELSE 0 END) AS is_ever_terminated
+  FROM se_library.nae_demo2.fact_deal_booked
+  GROUP BY DealKey_Deal

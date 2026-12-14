@@ -1,0 +1,44 @@
+unique_name: Placed Assignments
+object_type: dimension
+label: Placed Assignments
+hierarchies:
+  - unique_name: placed_assignments_hierarchy
+    label: Placed Assignments Hierarchy
+    levels:
+      - unique_name: placed_assignments_level
+        is_hidden: true
+        secondary_attributes:
+          - unique_name: is_ever_backed_out
+            label: is_ever_backed_out
+            contains_unique_names: false
+            dataset: dim_placed_assignement
+            is_unique_key: false
+            key_columns:
+              - is_ever_backed_out
+            name_column: is_ever_backed_out
+          - unique_name: is_ever_cancelled
+            label: is_ever_cancelled
+            contains_unique_names: false
+            dataset: dim_placed_assignement
+            is_unique_key: false
+            key_columns:
+              - is_ever_cancelled
+            name_column: is_ever_cancelled
+          - unique_name: is_ever_terminated
+            label: is_ever_terminated
+            contains_unique_names: false
+            dataset: dim_placed_assignement
+            is_unique_key: false
+            key_columns:
+              - is_ever_terminated
+            name_column: is_ever_terminated
+level_attributes:
+  - unique_name: placed_assignments_level
+    label: Placed Assignments Level
+    contains_unique_names: false
+    dataset: dim_placed_assignement
+    is_unique_key: false
+    key_columns:
+      - DealKey_Deal
+    name_column: DealKey_Deal
+type: standard

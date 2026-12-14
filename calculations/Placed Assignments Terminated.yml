@@ -1,0 +1,8 @@
+unique_name: Placed Assignments Terminated
+object_type: metric_calc
+label: Placed Assignments Terminated
+expression: |-
+  Sum(
+  [Placed Assignments].[is_ever_terminated].[is_ever_terminated],
+  [Measures].[Placed Row Count]
+  )

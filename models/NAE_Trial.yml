@@ -158,3 +158,13 @@ relationships:
     to:
       dimension: fact_assignment_booked_dimension
       level: fact_assignment_booked_dimension Level
+  - unique_name: >-
+      fact_deal_booked_DealKey_Deal_to_Placed
+      Assignments_placed_assignments_level
+    from:
+      dataset: fact_deal_booked
+      join_columns:
+        - DealKey_Deal
+    to:
+      dimension: Placed Assignments
+      level: placed_assignments_level
