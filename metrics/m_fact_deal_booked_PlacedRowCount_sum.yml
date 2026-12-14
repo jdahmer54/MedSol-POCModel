@@ -1,0 +1,6 @@
+unique_name: m_fact_deal_booked_PlacedRowCount_sum
+object_type: metric
+label: Placed Row Count
+calculation_method: sum
+column: PlacedRowCount
+dataset: fact_deal_booked
