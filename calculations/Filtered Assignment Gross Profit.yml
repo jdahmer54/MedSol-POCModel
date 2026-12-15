@@ -1,0 +1,5 @@
+unique_name: Filtered Assignment Gross Profit
+object_type: metric_calc
+label: Filtered Assignment Gross Profit
+expression: MDX expression
+is_hidden: false

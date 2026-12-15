@@ -2,7 +2,7 @@ unique_name: total_assignments_terminated
 object_type: metric_calc
 label: Total Assignments Terminated
 expression: >-
-  Aggregate(
+  Sum(
 
   {[fact_assignment_booked_dimension].[Booked Type].[Booked Type].&[Terminated],
 

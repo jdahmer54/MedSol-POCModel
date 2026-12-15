@@ -2,8 +2,9 @@ unique_name: Placed Assignments
 object_type: metric_calc
 label: Placed Assignments
 expression: |-
-  Aggregate(
+  sum(
   {[fact_assignment_booked_dimension].[Booked Type].[Booked Type].&[Placed],
   [fact_assignment_booked_dimension].[Booked Type].[Booked Type].&[Extension]},
   [Measures].[Rowcount (fact_assignment_booked)]
   )
+mdx_aggregate_function: SUM

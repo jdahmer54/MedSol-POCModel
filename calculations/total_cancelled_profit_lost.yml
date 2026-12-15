@@ -2,7 +2,7 @@ unique_name: total_cancelled_profit_lost
 object_type: metric_calc
 label: Total Cancelled Profit Lost
 expression: >-
-  Aggregate( 
+  Sum( 
 
   {[fact_assignment_booked_dimension].[Booked Type].[Booked Type].&[Cancelled],
 
