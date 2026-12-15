@@ -1,0 +1,4 @@
+unique_name: DAX - Total Terminated %
+object_type: metric_calc
+label: DAX - Total Terminated %
+expression: DIVIDE([DAX - Total Assignments Terminated], [DAX - Placed Assignments])

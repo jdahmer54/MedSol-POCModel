@@ -1,0 +1,4 @@
+unique_name: DAX - Placed Cancelled %
+object_type: metric_calc
+label: DAX - Placed Cancelled %
+expression: DIVIDE([DAX - Placed Assignments Cancelled], [DAX - Placed Assignments])

@@ -1,0 +1,4 @@
+unique_name: DAX - Total Backed Out %
+object_type: metric_calc
+label: DAX - Total Backed Out %
+expression: DIVIDE([DAX - Total Assignments Backed-Out], [DAX - Placed Assignments])
