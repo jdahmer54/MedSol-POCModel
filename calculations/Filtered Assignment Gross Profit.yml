@@ -1,5 +1,10 @@
 unique_name: Filtered Assignment Gross Profit
 object_type: metric_calc
 label: Filtered Assignment Gross Profit
-expression: MDX expression
-is_hidden: false
+expression: |-
+  aggregate(
+  {[fact_assignment_booked_dimension].[Booked Type].[Booked Type].&[Placed],
+  [fact_assignment_booked_dimension].[Booked Type].[Booked Type].&[Extension],
+  [fact_assignment_booked_dimension].[Booked Type].[Booked Type].&[Split]},
+      [Measures].[booked_gross_profit]
+    )

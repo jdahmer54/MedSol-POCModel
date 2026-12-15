@@ -2,7 +2,7 @@ unique_name: Filtered Placed Row Count
 object_type: metric_calc
 label: Filtered Placed Row Count
 expression: |-
-  Sum  (
+  Aggregate(
   {[fact_assignment_booked_dimension].[Booked Type].[Booked Type].&[Placed],
   [fact_assignment_booked_dimension].[Booked Type].[Booked Type].&[Extension],
   [fact_assignment_booked_dimension].[Booked Type].[Booked Type].&[Split]},
