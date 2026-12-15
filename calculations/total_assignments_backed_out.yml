@@ -2,7 +2,7 @@ unique_name: total_assignments_backed_out
 object_type: metric_calc
 label: Total Assignments Backed-Out
 expression: >-
-  Sum(
+  AGGREGATE(
 
   {[fact_assignment_booked_dimension].[Booked Type].[Booked Type].&[BackedOut],
 
