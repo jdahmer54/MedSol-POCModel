@@ -38,6 +38,8 @@ metrics:
   - unique_name: placed_backed_out_profit_lost
   - unique_name: placed_cancelled_profit_lost
   - unique_name: placed_terminated_profit_loss
+  - unique_name: Filtered Assignment Gross Profit
+  - unique_name: Filtered Placed Row Count
 relationships:
   - unique_name: fact_deal_day_CustomerKey_Customer_to_Account Dimension_Account Key
     from:

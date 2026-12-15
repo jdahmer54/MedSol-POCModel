@@ -4,5 +4,5 @@ label: Placed Assignments Backed-Out
 expression: |-
   (
   [Placed Assignments Dimension].[is_ever_backed_out].[is_ever_backed_out].&[1],
-  [Measures].[m_fact_deal_booked_PlacedRowCount_sum]
+  [Measures].[Filtered Placed Row Count]
   )
