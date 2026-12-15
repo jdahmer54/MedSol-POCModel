@@ -1,0 +1,8 @@
+unique_name: DAX - Placed Assignments
+object_type: metric_calc
+label: DAX - Placed Assignments
+expression: |-
+  CALCULATE(
+      [Rowcount (fact_assignment_booked)],
+      'fact_assignment_booked_dimension'[Booked Type] IN {"Placed", "Extension"}
+  )

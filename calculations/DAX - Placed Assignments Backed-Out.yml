@@ -1,0 +1,6 @@
+unique_name: DAX - Placed Assignments Backed-Out
+object_type: metric_calc
+label: DAX - Placed Assignments Backed-Out
+expression: |-
+  CALCULATE([Filtered Placed Row Count], 
+  'Placed Assignments Dimension'[is_ever_backed_out] = 1)

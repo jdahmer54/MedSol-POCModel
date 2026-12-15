@@ -1,0 +1,4 @@
+unique_name: DAX - Total Assignments Ended Before Start
+object_type: metric_calc
+label: DAX - Total Assignments Ended Before Start
+expression: '[DAX - Total Assignments Backed-Out] + [DAX - Total Assignments Cancelled]'

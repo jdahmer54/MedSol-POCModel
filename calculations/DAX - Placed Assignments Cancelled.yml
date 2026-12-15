@@ -1,0 +1,6 @@
+unique_name: DAX - Placed Assignments Cancelled
+object_type: metric_calc
+label: DAX - Placed Assignments Cancelled
+expression: |-
+  CALCULATE([Filtered Placed Row Count], 
+  'Placed Assignments Dimension'[is_ever_cancelled]= 1)

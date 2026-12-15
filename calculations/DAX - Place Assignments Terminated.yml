@@ -1,0 +1,6 @@
+unique_name: DAX - Place Assignments Terminated
+object_type: metric_calc
+label: DAX - Place Assignments Terminated
+expression: |-
+  CALCULATE([Filtered Placed Row Count], 
+  'Placed Assignments Dimension'[is_ever_terminated] = 1)

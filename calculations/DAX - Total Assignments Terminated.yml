@@ -1,0 +1,8 @@
+unique_name: DAX - Total Assignments Terminated
+object_type: metric_calc
+label: DAX - Total Assignments Terminated
+expression: |-
+  CALCULATE(
+        [m_fact_deal_booked_DealGUID_dc],
+        'fact_assignment_booked_dimension'[Booked Type] IN {"Terminated", "SplitTerminated"}
+    )

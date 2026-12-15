@@ -40,6 +40,16 @@ metrics:
   - unique_name: placed_terminated_profit_loss
   - unique_name: Filtered Assignment Gross Profit
   - unique_name: Filtered Placed Row Count
+  - unique_name: DAX - Placed Assignments
+  - unique_name: DAX - Total Assignments Backed-Out
+  - unique_name: DAX - Total Assignments Cancelled
+  - unique_name: DAX - Total Assignments Terminated
+  - unique_name: DAX - Total Assignments Ended Before Start
+  - unique_name: DAX - Placed Assignments Backed-Out
+  - unique_name: DAX - Placed Assignments Cancelled
+  - unique_name: DAX - Place Assignments Terminated
+  - unique_name: DAX - Actual Placed
+  - unique_name: DAX - Actual Total
 relationships:
   - unique_name: fact_deal_day_CustomerKey_Customer_to_Account Dimension_Account Key
     from:

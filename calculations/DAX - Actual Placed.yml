@@ -1,0 +1,6 @@
+unique_name: DAX - Actual Placed
+object_type: metric_calc
+label: DAX - Actual Placed
+expression: >-
+  [DAX - Placed Assignments] - ([DAX - Placed Assignments Backed-Out]+ [DAX -
+  Placed Assignments Cancelled])

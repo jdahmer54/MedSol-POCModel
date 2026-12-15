@@ -1,0 +1,8 @@
+unique_name: DAX - Total Assignments Cancelled
+object_type: metric_calc
+label: DAX - Total Assignments Cancelled
+expression: |-
+  CALCULATE(
+        [m_fact_deal_booked_DealGUID_dc],
+        'fact_assignment_booked_dimension'[Booked Type] IN {"Cancelled", "SplitCancelled"}
+    )
