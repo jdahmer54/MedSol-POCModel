@@ -1,0 +1,6 @@
+unique_name: placed_cancelled_percent
+object_type: metric_calc
+label: Placed Cancelled %
+expression: >-
+  divide([Measures].[Placed Assignments Cancelled],[Measures].[Placed
+  Assigments],0)

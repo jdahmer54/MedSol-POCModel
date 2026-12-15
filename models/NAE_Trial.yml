@@ -28,6 +28,16 @@ metrics:
   - unique_name: Placed Assignments Cancelled
   - unique_name: Placed Assignments Terminated
   - unique_name: m_fact_deal_booked_PlacedRowCount_sum
+  - unique_name: Actual Placed
+  - unique_name: placed_backed_out_percent
+  - unique_name: placed_cancelled_percent
+  - unique_name: placed_terminated_percent
+  - unique_name: actual_placed_percent
+  - unique_name: actual_total_percent
+  - unique_name: m_fact_deal_booked_Total_Assignment_Profit_sum
+  - unique_name: placed_backed_out_profit_lost
+  - unique_name: placed_cancelled_profit_lost
+  - unique_name: placed_terminated_profit_loss
 relationships:
   - unique_name: fact_deal_day_CustomerKey_Customer_to_Account Dimension_Account Key
     from:

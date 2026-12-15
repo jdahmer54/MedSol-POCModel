@@ -110,5 +110,10 @@ columns:
   - name: PlacedRowCount
     data_type: int
     sql: CASE WHEN BookedType IN ('Placed','Extension','Split') THEN 1 ELSE 0 END
+  - name: Total Assignment Profit
+    data_type: decimal(16,6)
+    sql: >-
+      CASE WHEN BookedType IN ('Placed','Extension','Split') THEN GrossProfit
+      ELSE 0 END
 connection_id: con_test_gold_edw
 table: fact_deal_booked

@@ -1,0 +1,4 @@
+unique_name: actual_placed_percent
+object_type: metric_calc
+label: Actual Placed %
+expression: divide([Measures].[Actual Placed], [Measures].[Placed Assigments],0)

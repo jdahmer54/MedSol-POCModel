@@ -1,0 +1,6 @@
+unique_name: placed_backed_out_percent
+object_type: metric_calc
+label: Placed Backed-Out %
+expression: >-
+  divide([Measures].[Placed Assignments Backed-Out], [Measures].[Placed
+  Assigments],0)

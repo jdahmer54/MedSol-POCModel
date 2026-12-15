@@ -1,0 +1,4 @@
+unique_name: actual_total_percent
+object_type: metric_calc
+label: Actual Total %
+expression: DIVIDE([Measures].[Actual Total], [Measures].[Placed Assigments],0)

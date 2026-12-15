@@ -1,0 +1,7 @@
+unique_name: Actual Placed
+object_type: metric_calc
+label: Actual Placed
+expression: >-
+  [Measures].[Placed Assigments]- (([Measures].[Placed Assignments Backed-Out] +
+  [Measures].[Placed Assignments Cancelled]))
+mdx_aggregate_function: SUM

@@ -1,4 +1,6 @@
 unique_name: total_cancelled_percent
 object_type: metric_calc
 label: Total Cancelled %
-expression: '[Measures].[total_assignments_cancelled] + [Measures].[Placed Assigments]'
+expression: >-
+  divide([Measures].[total_assignments_cancelled], [Measures].[Placed
+  Assigments],0)

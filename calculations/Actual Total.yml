@@ -4,3 +4,4 @@ label: Actual Total
 expression: >-
   [Measures].[Placed Assigments]-
   (([Measures].[total_assignments_backed_out]+[Measures].[total_assignments_cancelled]))
+mdx_aggregate_function: SUM

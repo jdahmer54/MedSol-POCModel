@@ -1,0 +1,6 @@
+unique_name: m_fact_deal_booked_Total_Assignment_Profit_sum
+object_type: metric
+label: Total Assignment Profit
+calculation_method: sum
+column: Total Assignment Profit
+dataset: fact_deal_booked
