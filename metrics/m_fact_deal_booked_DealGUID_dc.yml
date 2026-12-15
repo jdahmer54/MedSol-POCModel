@@ -2,5 +2,5 @@ unique_name: m_fact_deal_booked_DealGUID_dc
 object_type: metric
 label: Assignments - DC
 calculation_method: count distinct
-column: DealGUID
+column: DealKey_Deal
 dataset: fact_deal_booked

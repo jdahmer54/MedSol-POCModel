@@ -4,5 +4,5 @@ label: Placed Backed-Out Profit Lost
 expression: |-
   (
   [Placed Assignments Dimension].[is_ever_backed_out].[is_ever_backed_out].&[1],
-  [Measures].[total_assignment_profit]
+  [Measures].[m_fact_deal_booked_Total_Assignment_Profit_sum]
   )

@@ -4,5 +4,5 @@ label: Placed Terminated Profit Loss
 expression: |-
   (
   [Placed Assignments Dimension].[is_ever_terminated].[is_ever_terminated].&[1],
-  [Measures].[total_assignment_profit]
+  [Measures].[m_fact_deal_booked_Total_Assignment_Profit_sum]
   )
