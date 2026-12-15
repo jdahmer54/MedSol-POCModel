@@ -1,6 +1,6 @@
-unique_name: Placed Assignments
+unique_name: Placed Assignments Dimension
 object_type: dimension
-label: Placed Assignments
+label: placed_assignments_dimension
 hierarchies:
   - unique_name: placed_assignments_hierarchy
     label: Placed Assignments Hierarchy

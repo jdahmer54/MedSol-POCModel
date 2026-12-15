@@ -3,4 +3,4 @@ object_type: metric_calc
 label: Placed Terminated %
 expression: >-
   divide([Measures].[Placed Assignments Terminated],[Measures].[Placed
-  Assigments],0)
+  Assignments],0)

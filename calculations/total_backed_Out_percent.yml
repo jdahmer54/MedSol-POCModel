@@ -3,4 +3,4 @@ object_type: metric_calc
 label: Total Backed-Out %
 expression: >-
   divide([Measures].[total_assignments_backed_out], [Measures].[Placed
-  Assigments], 0)
+  Assignments], 0)

@@ -3,6 +3,6 @@ object_type: metric_calc
 label: Placed Cancelled Profit Lost
 expression: |-
   (
-  [Placed Assignments].[is_ever_cancelled].[is_ever_cancelled].&[1],
+  [Placed Assignments Dimension].[is_ever_cancelled].[is_ever_cancelled].&[1],
   [Measures].[total_assignment_profit]
   )

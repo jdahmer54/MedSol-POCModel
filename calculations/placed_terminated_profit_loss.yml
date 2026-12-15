@@ -3,6 +3,6 @@ object_type: metric_calc
 label: Placed Terminated Profit Loss
 expression: |-
   (
-  [Placed Assignments].[is_ever_terminated].[is_ever_terminated].&[1],
+  [Placed Assignments Dimension].[is_ever_terminated].[is_ever_terminated].&[1],
   [Measures].[total_assignment_profit]
   )

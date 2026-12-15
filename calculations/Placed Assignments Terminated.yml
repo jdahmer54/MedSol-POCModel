@@ -3,6 +3,6 @@ object_type: metric_calc
 label: Placed Assignments Terminated
 expression: |-
   (
-  [Placed Assignments].[is_ever_terminated].[is_ever_terminated].&[1],
+  [Placed Assignments Dimension].[is_ever_terminated].[is_ever_terminated].&[1],
   [Measures].[m_fact_deal_booked_PlacedRowCount_sum]
   )

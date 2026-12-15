@@ -1,6 +1,6 @@
-unique_name: Placed Assigments
+unique_name: Placed Assignments
 object_type: metric_calc
-label: Placed Assigments
+label: Placed Assignments
 expression: |-
   Aggregate(
   {[fact_assignment_booked_dimension].[Booked Type].[Booked Type].&[Placed],

@@ -3,4 +3,4 @@ object_type: metric_calc
 label: Total Cancelled %
 expression: >-
   divide([Measures].[total_assignments_cancelled], [Measures].[Placed
-  Assigments],0)
+  Assignments],0)

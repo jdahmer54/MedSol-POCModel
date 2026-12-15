@@ -3,6 +3,6 @@ object_type: metric_calc
 label: Placed Backed-Out Profit Lost
 expression: |-
   (
-  [Placed Assignments].[is_ever_backed_out].[is_ever_backed_out].&[1],
+  [Placed Assignments Dimension].[is_ever_backed_out].[is_ever_backed_out].&[1],
   [Measures].[total_assignment_profit]
   )

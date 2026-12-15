@@ -16,7 +16,7 @@ metrics:
   - unique_name: total_assignments_cancelled
   - unique_name: total_assignments_terminated
   - unique_name: total_assignment_profit
-  - unique_name: Placed Assigments
+  - unique_name: Placed Assignments
   - unique_name: total_assignments_ended_before_start
   - unique_name: total_backed-_out_profit_lost
   - unique_name: total_cancelled_profit_lost
@@ -173,12 +173,11 @@ relationships:
       dimension: fact_assignment_booked_dimension
       level: fact_assignment_booked_dimension Level
   - unique_name: >-
-      fact_deal_booked_DealKey_Deal_to_Placed
-      Assignments_placed_assignments_level
+      fact_deal_booked_DealKey_Deal_to_placed_assignments_dimension_placed_assignments_level
     from:
       dataset: fact_deal_booked
       join_columns:
         - DealKey_Deal
     to:
-      dimension: Placed Assignments
+      dimension: Placed Assignments Dimension
       level: placed_assignments_level
