@@ -49,7 +49,7 @@ columns:
   - name: ContractStatus
     data_type: string
   - name: CreatedOn
-    data_type: datetime
+    data_type: timestamp_ntz
   - name: CreditHold
     data_type: string
   - name: DefinitiveID
@@ -95,7 +95,7 @@ columns:
   - name: HousingQuoteLastUpdate
     data_type: date
   - name: ImplementationDate
-    data_type: datetime
+    data_type: timestamp_ntz
   - name: InvoiceVia
     data_type: string
   - name: LastTouchDate
@@ -103,7 +103,7 @@ columns:
   - name: LegalAccountName
     data_type: string
   - name: ModifiedOn
-    data_type: datetime
+    data_type: timestamp_ntz
   - name: MSP
     data_type: string
   - name: MSPContracted
@@ -121,13 +121,13 @@ columns:
   - name: NumberofOpenJobs
     data_type: int
   - name: NumberofOpenJobsLastUpdatedOn
-    data_type: datetime
+    data_type: timestamp_ntz
   - name: NumberofOpenJobsState
     data_type: int
   - name: NumberofOpenPositions
     data_type: int
   - name: NumberofOpenPositionsLastUpdatedOn
-    data_type: datetime
+    data_type: timestamp_ntz
   - name: NumberofTravelers
     data_type: int
   - name: OrientationHours
@@ -239,9 +239,9 @@ columns:
   - name: SourceSystemCode
     data_type: int
   - name: LoadDateTime
-    data_type: datetime
+    data_type: timestamp_ntz
   - name: UpdateDateTime
-    data_type: datetime
+    data_type: timestamp_ntz
   - name: DataQualityScore
     data_type: int
   - name: CurrentRecordIndicator
@@ -249,11 +249,8 @@ columns:
   - name: RecordStatusCode
     data_type: string
   - name: StartDateTime
-    data_type: datetime
+    data_type: timestamp_ntz
   - name: EndDateTime
-    data_type: datetime
-connection_id: con_test_gold_edw
-sql: |-
-  SELECT *
-  FROM test.gold_edw.dim_customer 
-  WHERE CurrentRecordIndicator
+    data_type: timestamp_ntz
+connection_id: con_prod_gold_edw
+table: dim_customer

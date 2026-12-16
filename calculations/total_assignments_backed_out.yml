@@ -12,3 +12,4 @@ expression: >-
   [Measures].[m_fact_deal_booked_DealGUID_dc]
 
   )
+mdx_aggregate_function: SUM
