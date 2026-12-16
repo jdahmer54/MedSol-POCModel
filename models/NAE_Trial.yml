@@ -56,6 +56,12 @@ metrics:
   - unique_name: DAX - Placed Backed-Out %
   - unique_name: DAX - Placed Cancelled %
   - unique_name: DAX = Placed Terminated %
+  - unique_name: DAX - Actual Placed %
+  - unique_name: DAX - Total Backed-Out Profit Loss
+  - unique_name: DAX Total Cancelled Profit Loss
+  - unique_name: DAX - Placed Backed-Out Profit Lost
+  - unique_name: DAX - Placed Cancelled Profit Loss
+  - unique_name: DAX - Placed Terminated Profit Lost
 relationships:
   - unique_name: fact_deal_day_CustomerKey_Customer_to_Account Dimension_Account Key
     from:

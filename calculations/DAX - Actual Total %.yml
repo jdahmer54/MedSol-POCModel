@@ -1,0 +1,4 @@
+unique_name: DAX - Actual Total %
+object_type: metric_calc
+label: DAX - Actual Total %
+expression: DIVIDE([DAX - Actual Total], [DAX - Placed Assignments])

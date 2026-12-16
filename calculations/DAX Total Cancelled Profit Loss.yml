@@ -1,0 +1,8 @@
+unique_name: DAX Total Cancelled Profit Loss
+object_type: metric_calc
+label: DAX Total Cancelled Profit Loss
+expression: |-
+  CALCULATE(
+      [booked_gross_profit],
+      'fact_assignment_booked_dimension'[Booked Type] IN {"Cancelled", "SplitCancelled"}
+  ) * -1

@@ -1,0 +1,6 @@
+unique_name: DAX - Placed Cancelled Profit Loss
+object_type: metric_calc
+label: DAX - Placed Cancelled Profit Loss
+expression: |-
+  CALCULATE([Filtered Assignment Gross Profit], 
+  'Placed Assignments Dimension'[is_ever_cancelled] = 1)
