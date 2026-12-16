@@ -41,27 +41,49 @@ metrics:
   - unique_name: Filtered Assignment Gross Profit
   - unique_name: Filtered Placed Row Count
   - unique_name: DAX - Placed Assignments
+    folder: DAX Calculations
   - unique_name: DAX - Total Assignments Backed-Out
+    folder: DAX Calculations
   - unique_name: DAX - Total Assignments Cancelled
+    folder: DAX Calculations
   - unique_name: DAX - Total Assignments Terminated
+    folder: DAX Calculations
   - unique_name: DAX - Total Assignments Ended Before Start
+    folder: DAX Calculations
   - unique_name: DAX - Placed Assignments Backed-Out
+    folder: DAX Calculations
   - unique_name: DAX - Placed Assignments Cancelled
+    folder: DAX Calculations
   - unique_name: DAX - Place Assignments Terminated
+    folder: DAX Calculations
   - unique_name: DAX - Actual Placed
+    folder: DAX Calculations
   - unique_name: DAX - Actual Total
+    folder: DAX Calculations
   - unique_name: DAX - Total Backed Out %
+    folder: DAX Calculations
   - unique_name: DAX - Total Cancelled %
+    folder: DAX Calculations
   - unique_name: DAX - Total Terminated %
+    folder: DAX Calculations
   - unique_name: DAX - Placed Backed-Out %
+    folder: DAX Calculations
   - unique_name: DAX - Placed Cancelled %
+    folder: DAX Calculations
   - unique_name: DAX = Placed Terminated %
+    folder: DAX Calculations
   - unique_name: DAX - Actual Placed %
+    folder: DAX Calculations
   - unique_name: DAX - Total Backed-Out Profit Loss
+    folder: DAX Calculations
   - unique_name: DAX Total Cancelled Profit Loss
+    folder: DAX Calculations
   - unique_name: DAX - Placed Backed-Out Profit Lost
+    folder: DAX Calculations
   - unique_name: DAX - Placed Cancelled Profit Loss
+    folder: DAX Calculations
   - unique_name: DAX - Placed Terminated Profit Lost
+    folder: DAX Calculations
 relationships:
   - unique_name: fact_deal_day_CustomerKey_Customer_to_Account Dimension_Account Key
     from:

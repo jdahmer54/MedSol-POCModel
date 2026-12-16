@@ -1,4 +1,5 @@
 unique_name: DAX - Actual Placed %
 object_type: metric_calc
 label: DAX - Actual Placed %
+folder: DAX Cacluations
 expression: DIVIDE([DAX - Actual Placed], [DAX - Placed Assignments])
