@@ -4,5 +4,5 @@ label: Placed Cancelled Profit Lost
 expression: |-
   (
   [Placed Assignments Dimension].[is_ever_cancelled].[is_ever_cancelled].&[1],
-  [Measures].[Filtered Assignment Gross Profit]
+  [Measures].[m_fact_deal_booked_Total_Assignment_Profit_sum]
   )

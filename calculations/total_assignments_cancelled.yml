@@ -2,13 +2,13 @@ unique_name: total_assignments_cancelled
 object_type: metric_calc
 label: Total Assignments Cancelled
 expression: >-
-  Aggregate(
+  sum(
 
   {[fact_assignment_booked_dimension].[Booked Type].[Booked Type].&[Cancelled],
 
   [fact_assignment_booked_dimension].[Booked Type].[Booked
   Type].&[SplitCancelled]},
 
-  [Measures].[m_fact_deal_booked_DealGUID_dc]
+  [Measures].[Rowcount (fact_assignment_booked)]
 
   )

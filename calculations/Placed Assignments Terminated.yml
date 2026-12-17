@@ -2,7 +2,7 @@ unique_name: Placed Assignments Terminated
 object_type: metric_calc
 label: Placed Assignments Terminated
 expression: |-
-  (
+  Sum(
   [Placed Assignments Dimension].[is_ever_terminated].[is_ever_terminated].&[1],
-  [Measures].[Filtered Placed Row Count]
+  [Measures].[m_fact_deal_booked_PlacedRowCount_sum]
   )

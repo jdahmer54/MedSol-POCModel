@@ -2,5 +2,5 @@ unique_name: DAX - Placed Terminated Profit Lost
 object_type: metric_calc
 label: DAX - Placed Terminated Profit Lost
 expression: |-
-  CALCULATE([Filtered Assignment Gross Profit], 
+  CALCULATE([m_fact_deal_booked_Total_Assignment_Profit_sum], 
   'Placed Assignments Dimension'[is_ever_terminated] = 1)

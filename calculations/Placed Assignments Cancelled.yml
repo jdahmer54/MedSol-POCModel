@@ -1,8 +1,10 @@
 unique_name: Placed Assignments Cancelled
 object_type: metric_calc
 label: Placed Assignments Cancelled
-expression: |-
-  (
-  [Placed Assignments Dimension].[is_ever_cancelled].[is_ever_cancelled].&[1],
-  [Measures].[Filtered Placed Row Count]
+expression: >-
+  Sum([Placed Assignments
+  Dimension].[is_ever_cancelled].[is_ever_cancelled].&[1],
+
+  [Measures].[m_fact_deal_booked_PlacedRowCount_sum]
+
   )

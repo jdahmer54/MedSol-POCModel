@@ -6,5 +6,5 @@ expression: |-
   {[fact_assignment_booked_dimension].[Booked Type].[Booked Type].&[Placed],
   [fact_assignment_booked_dimension].[Booked Type].[Booked Type].&[Extension],
   [fact_assignment_booked_dimension].[Booked Type].[Booked Type].&[Split]},
-    [Measures].[m_fact_deal_booked_PlacedRowCount_sum]
+    [Measures].[Rowcount (fact_assignment_booked)]
     )

@@ -1,8 +1,11 @@
 unique_name: Placed Assignments Backed-Out
 object_type: metric_calc
 label: Placed Assignments Backed-Out
-expression: |-
-  (
-  [Placed Assignments Dimension].[is_ever_backed_out].[is_ever_backed_out].&[1],
-  [Measures].[Filtered Placed Row Count]
+expression: >-
+  Sum([Placed Assignments
+  Dimension].[is_ever_backed_out].[is_ever_backed_out].&[1],
+
+  [Measures].[m_fact_deal_booked_PlacedRowCount_sum]
+
   )
+mdx_aggregate_function: SUM

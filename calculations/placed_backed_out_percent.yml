@@ -4,3 +4,4 @@ label: Placed Backed-Out %
 expression: >-
   divide([Measures].[Placed Assignments Backed-Out], [Measures].[Placed
   Assignments],0)
+mdx_aggregate_function: SUM
