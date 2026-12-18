@@ -29,7 +29,7 @@ level_attributes:
     label: Account Key
     contains_unique_names: false
     dataset: dim_customer
-    is_unique_key: true
+    is_unique_key: false
     key_columns:
       - CustomerKey
     name_column: CustomerKey
