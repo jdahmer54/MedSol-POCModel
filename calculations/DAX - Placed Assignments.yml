@@ -4,5 +4,7 @@ label: DAX - Placed Assignments
 expression: |-
   CALCULATE(
       [Rowcount (fact_assignment_booked)],
+      keepfilters(
       'fact_assignment_booked_dimension'[Booked Type] IN {"Placed", "Extension"}
+      )
   )

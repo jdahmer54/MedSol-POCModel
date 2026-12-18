@@ -8,3 +8,4 @@ expression: |-
   [fact_assignment_booked_dimension].[Booked Type].[Booked Type].&[Split]},
     [Measures].[Rowcount (fact_assignment_booked)]
     )
+is_hidden: true

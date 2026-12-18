@@ -4,6 +4,6 @@ label: DAX - Place Assignments Terminated
 expression: |-
   CALCULATE(
       [Rowcount (fact_assignment_booked)],
-      'fact_assignment_booked_dimension'[Booked Type] IN {"Placed", "Extension", "Split"},
-      'Placed Assignments Dimension'[is_ever_terminated] = 1
+      keepfilters('fact_assignment_booked_dimension'[Booked Type] IN {"Placed", "Extension", "Split"}),
+      keepfilters('Placed Assignments Dimension'[is_ever_terminated] = 1)
   )

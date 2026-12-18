@@ -8,3 +8,4 @@ expression: |-
   [fact_assignment_booked_dimension].[Booked Type].[Booked Type].&[Split]},
       [Measures].[booked_gross_profit]
     )
+is_hidden: true

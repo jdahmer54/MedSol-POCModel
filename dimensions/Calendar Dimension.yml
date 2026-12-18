@@ -18,6 +18,14 @@ hierarchies:
             key_columns:
               - EndOfWorkWeek
             name_column: EndOfWorkWeek
+          - unique_name: Date-SD
+            label: Date-SD
+            contains_unique_names: false
+            dataset: dim_calendar
+            is_unique_key: false
+            key_columns:
+              - Date
+            name_column: Date
 level_attributes:
   - unique_name: Date
     label: Date

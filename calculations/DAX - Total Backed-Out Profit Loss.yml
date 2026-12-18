@@ -4,5 +4,5 @@ label: DAX - Total Backed-Out Profit Loss
 expression: |-
   CALCULATE(
       [booked_gross_profit],
-      'fact_assignment_booked_dimension'[Booked Type] IN {"BackedOut", "SplitBackedOut"}
+      keepfilters('fact_assignment_booked_dimension'[Booked Type] IN {"BackedOut", "SplitBackedOut"})
   ) * -1

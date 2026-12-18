@@ -4,5 +4,5 @@ label: DAX Total Cancelled Profit Loss
 expression: |-
   CALCULATE(
       [booked_gross_profit],
-      'fact_assignment_booked_dimension'[Booked Type] IN {"Cancelled", "SplitCancelled"}
+      keepfilters('fact_assignment_booked_dimension'[Booked Type] IN {"Cancelled", "SplitCancelled"})
   ) * -1

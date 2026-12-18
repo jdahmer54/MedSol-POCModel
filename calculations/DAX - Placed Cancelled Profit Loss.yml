@@ -3,4 +3,4 @@ object_type: metric_calc
 label: DAX - Placed Cancelled Profit Loss
 expression: |-
   CALCULATE([m_fact_deal_booked_Total_Assignment_Profit_sum], 
-  'Placed Assignments Dimension'[is_ever_cancelled] = 1)
+  keepfilters('Placed Assignments Dimension'[is_ever_cancelled] = 1))

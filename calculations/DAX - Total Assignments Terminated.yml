@@ -4,5 +4,5 @@ label: DAX - Total Assignments Terminated
 expression: |-
   CALCULATE(
         [m_fact_deal_booked_DealGUID_dc],
-        'fact_assignment_booked_dimension'[Booked Type] IN {"Terminated", "SplitTerminated"}
+        keepfilters('fact_assignment_booked_dimension'[Booked Type] IN {"Terminated", "SplitTerminated"})
     )

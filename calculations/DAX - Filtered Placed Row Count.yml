@@ -4,5 +4,6 @@ label: DAX - Filtered Placed Row Count
 expression: |-
   CALCULATE(
       [m_fact_deal_booked_PlacedRowCount_sum],
+      KEEPFILTERS(
       'fact_assignment_booked_dimension'[Booked Type] in {"Placed", "Extension", "Split"}
-  )
+  ))

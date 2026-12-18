@@ -3,4 +3,4 @@ object_type: metric_calc
 label: DAX - Placed Backed-Out Profit Lost
 expression: |-
   CALCULATE([m_fact_deal_booked_Total_Assignment_Profit_sum], 
-  'Placed Assignments Dimension'[is_ever_backed_out] = 1)
+  keepfilters('Placed Assignments Dimension'[is_ever_backed_out] = 1))
